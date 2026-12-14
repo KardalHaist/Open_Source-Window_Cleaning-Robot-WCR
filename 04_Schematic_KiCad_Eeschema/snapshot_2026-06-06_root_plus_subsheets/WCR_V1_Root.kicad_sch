@@ -1,0 +1,1082 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "645c0f80-36e8-410d-9784-82d307835dfe")
+	(paper "USLetter")
+	(lib_symbols)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 27.94 24.13 0)
+		(size 59.69 44.45)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "77cd922b-fd8c-4d46-88a7-edc4f182d4f0")
+	)
+	(label "LED_BLU"
+		(at 193.04 93.98 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "01c4d4ee-7c0a-4509-a262-71d2125b6972")
+	)
+	(label "nSLEEP_A"
+		(at 66.04 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "0234be22-efcc-489e-b1cf-1895cc3782e8")
+	)
+	(label "CHG_STATUS"
+		(at 111.76 63.5 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "024d237a-c71e-4c89-aa09-2279438eb5d6")
+	)
+	(label "LED_RED"
+		(at 193.04 88.9 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d3d7060-f7f6-4ded-9482-269947881a8b")
+	)
+	(label "IR_SENS_2"
+		(at 83.82 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "110f26b9-a9cc-42bb-93a1-cf7d91086751")
+	)
+	(label "LED_GRN"
+		(at 193.04 83.82 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c7380dc-5525-4eb0-96ad-0ccbf3cc7222")
+	)
+	(label "nSLEEP_A"
+		(at 257.81 109.22 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "274bd4fa-2040-4ea3-a229-8e06aa62c5e5")
+	)
+	(label "IR_SENS_2"
+		(at 193.04 72.39 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "2944e0ff-6101-4c3b-b0fe-68b37d8abbb4")
+	)
+	(label "DONE_STATUS"
+		(at 111.76 54.61 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "3117c871-46e0-4d77-b5f6-47c4b41fa861")
+	)
+	(label "FAULT_A"
+		(at 204.47 120.65 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "3e9a9d1c-8b19-4808-969a-28f62e8919fe")
+	)
+	(label "DIR_B"
+		(at 193.04 97.79 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ef2c899-c0a0-457b-ba4d-b2eb832f83d1")
+	)
+	(label "PWM_BLOWER"
+		(at 193.04 105.41 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "4b9ebc7b-1b8e-4bc3-8967-e2063ea36361")
+	)
+	(label "PWM_B"
+		(at 69.85 140.97 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d8c74b6-790f-4806-897c-9082c05e2c85")
+	)
+	(label "LED_RED"
+		(at 46.99 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "53f62a0d-a506-4585-b47b-057ab6d0e46a")
+	)
+	(label "ENC_A_5V"
+		(at 238.76 120.65 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "58c76869-87d1-42df-a23a-ffb4fcaf6a70")
+	)
+	(label "CHG_STATUS"
+		(at 78.74 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "5e5451fd-d3ea-4a4b-99f0-9cc35b8d00a5")
+	)
+	(label "FAULT_A"
+		(at 72.39 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "65cbf70a-9053-4f86-96b7-f1330d5e341b")
+	)
+	(label "PWM_BLOWER"
+		(at 91.44 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "67d2a815-045b-4e37-b796-52221944a181")
+	)
+	(label "LED_ORG"
+		(at 54.61 140.97 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "67f10bc1-ec05-4221-b968-f4286a9cafc2")
+	)
+	(label "BUZZER"
+		(at 25.4 153.67 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "69b30d5f-1918-4524-a9cb-96f8bef82d18")
+	)
+	(label "PWM_A"
+		(at 222.25 120.65 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d3fd8d1-4cc0-4b49-b386-e371ce7d410e")
+	)
+	(label "nSLEEP_B"
+		(at 25.4 157.48 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f02d5a2-c9f7-48b1-ab04-c747a5223f86")
+	)
+	(label "DIR_A"
+		(at 25.4 173.99 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "85e1a863-68f0-40e5-ae35-411303db4387")
+	)
+	(label "PWM_B"
+		(at 193.04 58.42 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "869766df-db5e-44f0-a353-9d6c742fc7a9")
+	)
+	(label "IR_RX"
+		(at 257.81 58.42 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "8906f3e9-4a72-4822-9b86-80ef8b17b728")
+	)
+	(label "DIR_A"
+		(at 228.6 120.65 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "8bce18a4-bb0d-47f2-bff0-a99012c4eade")
+	)
+	(label "DONE_STATUS"
+		(at 25.4 166.37 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "974ffe90-5022-4a48-9514-313aba8d27df")
+	)
+	(label "ENC_B_5V"
+		(at 193.04 109.22 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "a77b40aa-cab7-4706-bc63-01bcea834fcf")
+	)
+	(label "ENC_B_5V"
+		(at 46.99 140.97 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "a897ca44-4b85-462b-b9bf-d9123ce4de23")
+	)
+	(label "IR_SENS_1"
+		(at 25.4 170.18 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "ab47c180-6b77-44b0-95e2-fcab739727af")
+	)
+	(label "IR_SENS_3"
+		(at 52.07 140.97 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "aff6b8f3-0966-49c2-816d-0fd5ebbfaba5")
+	)
+	(label "nSLEEP_B"
+		(at 193.04 78.74 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba212f66-b564-453c-a500-969f8d8d2a67")
+	)
+	(label "BUZZER"
+		(at 193.04 66.04 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "c213f557-020d-4882-852b-d4167d7603e7")
+	)
+	(label "FAULT_B"
+		(at 257.81 99.06 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "c77d38f5-1c2a-4d48-bed2-7e7bf98df05b")
+	)
+	(label "FAULT_B"
+		(at 104.14 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "cba700d2-1eb1-43e5-ab60-59a923a7f09c")
+	)
+	(label "ENC_A_5V"
+		(at 25.4 180.34 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "cd02a66b-148f-4f2d-a9bf-f683f5d06924")
+	)
+	(label "IR_RX"
+		(at 25.4 162.56 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "cdf0300c-ee00-4d16-b66c-58ec7f0200e8")
+	)
+	(label "IR_SENS_3"
+		(at 213.36 120.65 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "d03270f6-faad-4ef1-a852-2214d593bdb3")
+	)
+	(label "LED_ORG"
+		(at 193.04 52.07 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0afab38-0c2c-4644-b570-8268d1c48b17")
+	)
+	(label "LED_GRN"
+		(at 57.15 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "e5abe420-6ec5-42ff-9941-5f2d78a46385")
+	)
+	(label "IR_SENS_1"
+		(at 215.9 25.4 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "e698cfa9-0b7d-4d03-8888-99e1a8baf8e3")
+	)
+	(label "PWM_A"
+		(at 30.48 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "f0bc442c-c1b5-4cba-aad4-51919d42f32e")
+	)
+	(label "DIR_B"
+		(at 60.96 140.97 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "f581b4a1-9397-4ab0-8835-16f255c9dcdb")
+	)
+	(label "LED_BLU"
+		(at 99.06 190.5 270)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "fcddfc9b-ab91-4e4d-93f4-5445a999349e")
+	)
+	(sheet
+		(at 193.04 25.4)
+		(size 64.77 95.25)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "41bd7ae5-c11d-4f2c-895c-2ac371d331e0")
+		(property "Sheetname" "MCU_Core"
+			(at 193.04 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_Peripherals.kicad_sch"
+			(at 193.04 121.2346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED_GRN" output
+			(at 193.04 83.82 180)
+			(uuid "bfd1f9fe-ff97-4355-9dab-d544ffc9707c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nSLEEP_B" output
+			(at 193.04 78.74 180)
+			(uuid "09ad0458-241c-4510-b7e1-f52d1a0161e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IR_SENS_2" input
+			(at 193.04 72.39 180)
+			(uuid "e19908c1-c76e-400b-ba4e-7d95dd71e9f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZZER" output
+			(at 193.04 66.04 180)
+			(uuid "f31fc3b8-8de3-4bdb-a3b1-a825c8e2b733")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_B" output
+			(at 193.04 58.42 180)
+			(uuid "32f4df42-54fd-4ee8-b159-1992706e70e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_ORG" output
+			(at 193.04 52.07 180)
+			(uuid "eb5536ed-d000-4b28-b99a-b46733d201d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IR_SENS_1" input
+			(at 215.9 25.4 90)
+			(uuid "5ee2cc2a-ff0a-4d43-bb83-6e045e1ccb06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_RED" output
+			(at 193.04 88.9 180)
+			(uuid "524f3e50-68a4-4a19-acdd-c182738141cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_BLU" output
+			(at 193.04 93.98 180)
+			(uuid "8a141020-56ab-48e2-a173-59cc26e71890")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIR_B" output
+			(at 193.04 97.79 180)
+			(uuid "f8aec377-bbf8-4c60-97a2-40fece2070dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_BLOWER" output
+			(at 193.04 105.41 180)
+			(uuid "952b5b4d-d05d-4af7-93dd-67f994c76a4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENC_B_5V" input
+			(at 193.04 109.22 180)
+			(uuid "2fda5d99-7edd-448e-9d1e-c1ffdc21d57d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_A" input
+			(at 204.47 120.65 270)
+			(uuid "69631370-3696-4a18-9adf-1e613fa40d1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IR_SENS_3" input
+			(at 213.36 120.65 270)
+			(uuid "c753a3a0-67c3-46d3-96a0-48ac720cd723")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_A" output
+			(at 222.25 120.65 270)
+			(uuid "0364be74-94fb-45e2-af52-76cabc0505eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIR_A" output
+			(at 228.6 120.65 270)
+			(uuid "8c77fff0-7a4f-4e94-9c27-e6ac90dfe9be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENC_A_5V" input
+			(at 238.76 120.65 270)
+			(uuid "fc715a85-b4b1-448a-a7f8-d03b3be2f823")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nSLEEP_A" output
+			(at 257.81 109.22 0)
+			(uuid "deff7a5d-c053-4a3c-920a-87d62ba03200")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT_B" input
+			(at 257.81 99.06 0)
+			(uuid "18a1eb7e-8733-4c86-b2a7-f7ba79ed9638")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IR_RX" input
+			(at 257.81 58.42 0)
+			(uuid "c02bd54e-a8f4-4e04-8425-a811320fafab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KICAD_WCR_FINAL_FILES_PCB_CREATION"
+				(path "/645c0f80-36e8-410d-9784-82d307835dfe"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 140.97)
+		(size 97.79 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4f3234fc-a722-4ebe-8464-fb9a88a5146e")
+		(property "Sheetname" "Motor_Sensing"
+			(at 25.4 140.2584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor_Sensing.kicad_sch"
+			(at 25.4 191.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "nSLEEP_A" input
+			(at 66.04 190.5 270)
+			(uuid "23a283fb-52de-4903-b714-0c7953dbb2af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_A" output
+			(at 72.39 190.5 270)
+			(uuid "33c60a68-5eb1-4265-8b78-c21056c6f1ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CHG_STATUS" input
+			(at 78.74 190.5 270)
+			(uuid "118165c2-9447-44b9-8356-454c841c8038")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IR_SENS_2" output
+			(at 83.82 190.5 270)
+			(uuid "3340e587-8164-4b78-894b-5d4a88b729d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_BLOWER" input
+			(at 91.44 190.5 270)
+			(uuid "018c59ce-6d2f-4b19-aaeb-76b67a9e4a0f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_BLU" input
+			(at 99.06 190.5 270)
+			(uuid "f681203e-8510-422e-978e-f0f4e5ab1a63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_B" output
+			(at 104.14 190.5 270)
+			(uuid "db0aaf81-2cf7-45c7-b970-b7ce7dd1b5df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_GRN" input
+			(at 57.15 190.5 270)
+			(uuid "df19583e-4f1b-46a2-ae82-68ec2c0a5b0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_RED" input
+			(at 46.99 190.5 270)
+			(uuid "5bbab5e8-616a-41ac-aaba-36269ce609b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IR_SENS_1" output
+			(at 25.4 170.18 180)
+			(uuid "f1e62f5f-7f13-49d6-b1cf-732521566f29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIR_A" input
+			(at 25.4 173.99 180)
+			(uuid "4537ae1e-409c-451e-8567-fef2f0aa143f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENC_A_5V" output
+			(at 25.4 180.34 180)
+			(uuid "aeb6ecbc-f610-4e2e-9f0d-18740f5e3625")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_A" input
+			(at 30.48 190.5 270)
+			(uuid "f44b4d1d-30a2-40f8-9655-25034c9e6392")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DONE_STATUS" input
+			(at 25.4 166.37 180)
+			(uuid "ecb23b75-bcdd-4515-9dcb-321c5fd3c77c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IR_RX" output
+			(at 25.4 162.56 180)
+			(uuid "405571b7-9e52-490b-a636-7d45ef2879c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nSLEEP_B" input
+			(at 25.4 157.48 180)
+			(uuid "4f711e42-a017-471b-b92b-cf3d2a51fce2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZZER" input
+			(at 25.4 153.67 180)
+			(uuid "af66cab1-b312-42cb-b827-1c371e6c74f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENC_B_5V" output
+			(at 46.99 140.97 90)
+			(uuid "eaf95db8-26fb-4e16-ba77-277e80920f9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IR_SENS_3" output
+			(at 52.07 140.97 90)
+			(uuid "4dc5f7db-99b9-47ad-abd0-fce77b00aa8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_ORG" input
+			(at 54.61 140.97 90)
+			(uuid "d49189ba-8b8c-484f-bd47-8f3bb8e0495c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIR_B" input
+			(at 60.96 140.97 90)
+			(uuid "c9f5f81f-1b0d-4a5f-9b17-ab5af11974b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_B" input
+			(at 69.85 140.97 90)
+			(uuid "aa07cc57-fb91-43a6-ac6c-96df57313c12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KICAD_WCR_FINAL_FILES_PCB_CREATION"
+				(path "/645c0f80-36e8-410d-9784-82d307835dfe"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 25.4)
+		(size 67.31 92.71)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ef4f8ccb-76c1-423d-a8b2-023d472b2cb0")
+		(property "Sheetname" "Battery_Charger"
+			(at 111.76 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Battery_Charger.kicad_sch"
+			(at 111.76 118.6946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DONE_STATUS" output
+			(at 111.76 54.61 180)
+			(uuid "7f0538a0-abb3-48d1-83d7-80c17a355115")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CHG_STATUS" output
+			(at 111.76 63.5 180)
+			(uuid "17f0fadb-c12a-400e-8409-2e0d529e170d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KICAD_WCR_FINAL_FILES_PCB_CREATION"
+				(path "/645c0f80-36e8-410d-9784-82d307835dfe"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 22.86)
+		(size 64.77 93.98)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f9cb3080-c793-4ffa-8959-daad052a7d7f")
+		(property "Sheetname" "PWR_RAILS"
+			(at 25.4 22.1484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PWR_Rails.kicad_sch"
+			(at 25.4 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KICAD_WCR_FINAL_FILES_PCB_CREATION"
+				(path "/645c0f80-36e8-410d-9784-82d307835dfe"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

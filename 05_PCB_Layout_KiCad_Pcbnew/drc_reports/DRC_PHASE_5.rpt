@@ -1,0 +1,83 @@
+** Drc report for KICAD_WCR_FINAL_FILES_PCB_CREATION.kicad_pcb **
+** Created on 2026-06-29T09:38:40-0400 **
+
+** Found 20 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)
+    Rule: board setup constraints hole; error
+    @(49.7200 mm, 173.3950 mm): NPTH pad of J9
+    @(50.0600 mm, 172.3300 mm): Pad A4 [unconnected-(J9-VBUS-PadA4)_1] of J9 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1651 mm)
+    Rule: board setup constraints hole; error
+    @(49.7200 mm, 173.3950 mm): NPTH pad of J9
+    @(49.5600 mm, 172.3300 mm): Pad B12 [GND] of J9 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1651 mm)
+    Rule: board setup constraints hole; error
+    @(55.5000 mm, 173.3950 mm): NPTH pad of J9
+    @(55.6600 mm, 172.3300 mm): Pad B1 [GND] of J9 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)
+    Rule: board setup constraints hole; error
+    @(55.5000 mm, 173.3950 mm): NPTH pad of J9
+    @(55.1600 mm, 172.3300 mm): Pad A9 [unconnected-(J9-VBUS-PadA4)_2] of J9 on F.Cu
+[shorting_items]: Items shorting two nets (nets unconnected-(J9-VBUS-PadA4)_1 and unconnected-(J9-VBUS-PadA4)_3)
+    Local override; error
+    @(50.0600 mm, 172.3300 mm): Pad A4 [unconnected-(J9-VBUS-PadA4)_1] of J9 on F.Cu
+    @(50.3600 mm, 172.3300 mm): Pad B9 [unconnected-(J9-VBUS-PadA4)_3] of J9 on F.Cu
+[shorting_items]: Items shorting two nets (nets unconnected-(J9-VBUS-PadA4)_2 and unconnected-(J9-VBUS-PadA4))
+    Local override; error
+    @(55.1600 mm, 172.3300 mm): Pad A9 [unconnected-(J9-VBUS-PadA4)_2] of J9 on F.Cu
+    @(54.8600 mm, 172.3300 mm): Pad B4 [unconnected-(J9-VBUS-PadA4)] of J9 on F.Cu
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(30.1500 mm, 107.4500 mm): Footprint U8
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(30.1500 mm, 107.4500 mm): Footprint U8
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(42.8254 mm, 105.7250 mm): Footprint U7
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(42.8254 mm, 105.7250 mm): Footprint U7
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(83.1622 mm, 101.4698 mm): PTH pad 11 [GND] of U3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(84.4622 mm, 100.1698 mm): PTH pad 12 [GND] of U3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(84.4622 mm, 98.8698 mm): PTH pad 14 [GND] of U3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(83.1622 mm, 98.8698 mm): PTH pad 15 [GND] of U3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(39.7754 mm, 108.0000 mm): Pad 16 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(50.0600 mm, 172.3300 mm): Pad A4 [unconnected-(J9-VBUS-PadA4)_1] of J9 on F.Cu
+    @(50.3600 mm, 172.3300 mm): Pad B9 [unconnected-(J9-VBUS-PadA4)_3] of J9 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(55.1600 mm, 172.3300 mm): Pad A9 [unconnected-(J9-VBUS-PadA4)_2] of J9 on F.Cu
+    @(54.8600 mm, 172.3300 mm): Pad B4 [unconnected-(J9-VBUS-PadA4)] of J9 on F.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(34.4000 mm, 105.8250 mm): Track [GND] on F.Cu, length 0.4000 mm
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'WCR_Footprints'.
+    Local override; warning
+    @(45.1400 mm, 152.5000 mm): Footprint U1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7874 mm)
+    Rule: board setup constraints silk text height; warning
+    @(65.5550 mm, 112.5625 mm): Reference field of D1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

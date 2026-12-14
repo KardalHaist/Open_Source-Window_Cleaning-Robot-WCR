@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "AO4407A")(type "KiCad")(uri "${KIPRJMOD}/WCR_CUSTOM_LIBS/AO4407A/AO4407A.kicad_sym")(options "")(descr ""))
+  (lib (name "SMBJ24A")(type "KiCad")(uri "${KIPRJMOD}/WCR_CUSTOM_LIBS/SMBJ24A/SMBJ24A.kicad_sym")(options "")(descr ""))
+  (lib (name "TPS54331DR")(type "KiCad")(uri "${KIPRJMOD}/WCR_CUSTOM_LIBS/TPS54331DR/TPS54331DR.kicad_sym")(options "")(descr ""))
+)

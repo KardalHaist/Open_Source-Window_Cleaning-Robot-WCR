@@ -1,0 +1,119 @@
+ERC report (2026-05-22T15:37:08-0400, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'DRV8874PWPR' doesn't match copy in library '2026-05-21_00-52-30'
+    ; warning
+    @(73.66 mm, 81.28 mm): Symbol U7 [DRV8874PWPR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'TSOP38238'.
+    ; warning
+    @(204.47 mm, 38.10 mm): Symbol U9 [TSOP38238]
+[footprint_link_issues]: The current configuration does not include the footprint library ''.
+    ; warning
+    @(351.79 mm, 194.31 mm): Symbol U8 [DRV8874PWPR]
+[lib_symbol_mismatch]: Symbol 'DRV8874PWPR' doesn't match copy in library '2026-05-21_00-52-30'
+    ; warning
+    @(351.79 mm, 194.31 mm): Symbol U8 [DRV8874PWPR]
+[lib_symbol_mismatch]: Symbol 'CN3704' doesn't match copy in library '2026-05-20_19-12-13'
+    ; warning
+    @(129.54 mm, 72.39 mm): Symbol U5 [CN3704]
+[footprint_link_issues]: The current configuration does not include the footprint library 'AO3407A'.
+    ; warning
+    @(181.61 mm, 59.69 mm): Symbol Q_CHG1 [AO3407A]
+
+***** Sheet /PWR_RAILS/
+
+***** Sheet /Battery_Charger/
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 72.39 mm): Symbol U5 Pin 1 [VG, Unspecified, Line]
+    @(189.23 mm, 67.31 mm): Symbol C_VG1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 80.01 mm): Symbol U5 Pin 4 [*CHRG, Unspecified, Line]
+    @(31.75 mm, 180.34 mm): Symbol R_34 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 82.55 mm): Symbol U5 Pin 5 [*DONE, Unspecified, Line]
+    @(59.69 mm, 179.07 mm): Symbol R_35 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 85.09 mm): Symbol U5 Pin 6 [TEMP, Unspecified, Line]
+    @(262.89 mm, 49.53 mm): Symbol R_NTC_BIAS1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 87.63 mm): Symbol U5 Pin 7 [EOC, Unspecified, Line]
+    @(114.30 mm, 97.79 mm): Symbol R_EOC1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(170.18 mm, 72.39 mm): Symbol U5 Pin 16 [DRV, Unspecified, Line]
+    @(179.07 mm, 62.23 mm): Symbol Q_CHG1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(170.18 mm, 77.47 mm): Symbol U5 Pin 14 [BAT, Unspecified, Line]
+    @(232.41 mm, 57.15 mm): Symbol R_SNS1 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(170.18 mm, 80.01 mm): Symbol U5 Pin 13 [CSP, Unspecified, Line]
+    @(207.01 mm, 57.15 mm): Symbol L_CHG1 Pin 2 [2, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(170.18 mm, 87.63 mm): Symbol U5 Pin 10 [TEST, Unspecified, Line]
+    @(170.18 mm, 87.63 mm): Symbol #PWR034 Pin 1 [Power input, Line]
+
+***** Sheet /MCU_Core/
+
+***** Sheet /Motor_Sensing/
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(58.42 mm, 232.41 mm): Symbol OPT1 Pin 1 [C, Unspecified, Line]
+    @(58.42 mm, 218.44 mm): Symbol R_27 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(58.42 mm, 240.03 mm): Symbol OPT1 Pin 2 [E, Unspecified, Line]
+    @(76.20 mm, 247.65 mm): Symbol #PWR063 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(99.06 mm, 232.41 mm): Symbol OPT1 Pin 3 [A, Unspecified, Line]
+    @(99.06 mm, 227.33 mm): Symbol R_24 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(115.57 mm, 232.41 mm): Symbol OPT2 Pin 1 [C, Unspecified, Line]
+    @(115.57 mm, 218.44 mm): Symbol R_28 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(99.06 mm, 240.03 mm): Symbol OPT1 Pin 4 [C, Unspecified, Line]
+    @(115.57 mm, 240.03 mm): Symbol OPT2 Pin 2 [E, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(115.57 mm, 240.03 mm): Symbol OPT2 Pin 2 [E, Unspecified, Line]
+    @(133.35 mm, 247.65 mm): Symbol #PWR068 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(156.21 mm, 232.41 mm): Symbol OPT2 Pin 3 [A, Unspecified, Line]
+    @(156.21 mm, 227.33 mm): Symbol R_25 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(156.21 mm, 240.03 mm): Symbol OPT2 Pin 4 [C, Unspecified, Line]
+    @(170.18 mm, 251.46 mm): Symbol OPT3 Pin 2 [E, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(170.18 mm, 243.84 mm): Symbol OPT3 Pin 1 [C, Unspecified, Line]
+    @(170.18 mm, 229.87 mm): Symbol R_29 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(170.18 mm, 251.46 mm): Symbol OPT3 Pin 2 [E, Unspecified, Line]
+    @(187.96 mm, 259.08 mm): Symbol #PWR072 Pin 1 [Power input, Line]
+[multiple_net_names]: Both +5V and IR3_LED_NODE are attached to the same items; +5V will be used in the netlist
+    ; warning
+    @(299.72 mm, 82.55 mm): Symbol #PWR083 Pin 1 [Power input, Line]
+    @(210.82 mm, 229.87 mm): Label 'IR3_LED_NODE'
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(210.82 mm, 243.84 mm): Symbol OPT3 Pin 3 [A, Unspecified, Line]
+    @(210.82 mm, 238.76 mm): Symbol R_26 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(210.82 mm, 251.46 mm): Symbol OPT3 Pin 4 [C, Unspecified, Line]
+    @(187.96 mm, 259.08 mm): Symbol #PWR072 Pin 1 [Power input, Line]
+
+ ** ERC messages: 28  Errors 0  Warnings 28

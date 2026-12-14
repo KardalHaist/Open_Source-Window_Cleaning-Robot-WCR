@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SWPA6045S6R8MT
+D Power Inductors 6.8uH +/-20% 3A SMD,6.0x6.0x4.5mm RoHS
+K
+F https://datasheet.lcsc.com/szlcsc/1811011214_Sunlord-SWPA6045S6R8MT_C57254.pdf
+$ENDCMP
+#
+#End Doc Library

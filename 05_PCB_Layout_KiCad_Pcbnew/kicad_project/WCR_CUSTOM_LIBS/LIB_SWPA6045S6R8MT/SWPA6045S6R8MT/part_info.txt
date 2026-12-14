@@ -1,0 +1,9 @@
+Manufacturer=SUNLORD
+PartNumber=SWPA6045S6R8MT
+PartCategory=Inductor
+PackageCategory=Inductors Precision Moulded
+PinCount=2
+Version=1.1
+Released=2021-01-09 02:57:16
+Downloaded=2026-06-08 20:04:04
+3D=Y

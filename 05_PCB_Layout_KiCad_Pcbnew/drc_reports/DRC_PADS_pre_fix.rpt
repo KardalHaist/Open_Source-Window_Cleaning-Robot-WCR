@@ -1,0 +1,428 @@
+** Drc report for KICAD_WCR_FINAL_FILES_PCB_CREATION.kicad_pcb **
+** Created on 2026-07-01T15:14:50-0400 **
+
+** Found 101 DRC violations **
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 1.4246 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 107.4500 mm): PTH pad 18 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 1.3000 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 106.5000 mm): PTH pad 19 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 107.4500 mm): PTH pad 27 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 1.3000 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 108.4000 mm): PTH pad 20 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.3500 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 109.3500 mm): PTH pad 21 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.3500 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 105.5500 mm): PTH pad 22 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 105.5500 mm): PTH pad 23 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 106.5000 mm): PTH pad 26 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 109.3500 mm): PTH pad 24 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 108.4000 mm): PTH pad 25 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 107.4500 mm): PTH pad 28 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 106.5000 mm): PTH pad 29 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 108.4000 mm): PTH pad 30 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 109.3500 mm): PTH pad 31 [<no net>] of U8
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 105.5500 mm): PTH pad 32 [<no net>] of U8
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1651 mm)
+    Rule: board setup constraints hole; error
+    @(49.5600 mm, 172.3300 mm): Pad B12 [GND] of J9 on F.Cu
+    @(49.7200 mm, 173.3950 mm): NPTH pad of J9
+[shorting_items]: Items shorting two nets (nets unconnected-(J9-VBUS-PadA4)_3 and unconnected-(J9-VBUS-PadA4)_1)
+    Local override; error
+    @(50.3600 mm, 172.3300 mm): Pad B9 [unconnected-(J9-VBUS-PadA4)_3] of J9 on F.Cu
+    @(50.0600 mm, 172.3300 mm): Pad A4 [unconnected-(J9-VBUS-PadA4)_1] of J9 on F.Cu
+[shorting_items]: Items shorting two nets (nets unconnected-(J9-VBUS-PadA4) and unconnected-(J9-VBUS-PadA4)_2)
+    Local override; error
+    @(54.8600 mm, 172.3300 mm): Pad B4 [unconnected-(J9-VBUS-PadA4)] of J9 on F.Cu
+    @(55.1600 mm, 172.3300 mm): Pad A9 [unconnected-(J9-VBUS-PadA4)_2] of J9 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1651 mm)
+    Rule: board setup constraints hole; error
+    @(55.6600 mm, 172.3300 mm): Pad B1 [GND] of J9 on F.Cu
+    @(55.5000 mm, 173.3950 mm): NPTH pad of J9
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)
+    Rule: board setup constraints hole; error
+    @(55.1600 mm, 172.3300 mm): Pad A9 [unconnected-(J9-VBUS-PadA4)_2] of J9 on F.Cu
+    @(55.5000 mm, 173.3950 mm): NPTH pad of J9
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2005 mm)
+    Rule: board setup constraints hole; error
+    @(50.0600 mm, 172.3300 mm): Pad A4 [unconnected-(J9-VBUS-PadA4)_1] of J9 on F.Cu
+    @(49.7200 mm, 173.3950 mm): NPTH pad of J9
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.6100 mm)
+    Rule: netclass 'Default'; error
+    @(83.1622 mm, 98.8698 mm): PTH pad 15 [<no net>] of U3
+    @(83.8122 mm, 100.1698 mm): Pad 9 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.6100 mm)
+    Rule: netclass 'Default'; error
+    @(84.4622 mm, 98.8698 mm): PTH pad 14 [<no net>] of U3
+    @(83.8122 mm, 100.1698 mm): Pad 9 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.6100 mm)
+    Rule: netclass 'Default'; error
+    @(83.1622 mm, 100.1698 mm): PTH pad 13 [<no net>] of U3
+    @(83.8122 mm, 100.1698 mm): Pad 9 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.6100 mm)
+    Rule: netclass 'Default'; error
+    @(84.4622 mm, 100.1698 mm): PTH pad 12 [<no net>] of U3
+    @(83.8122 mm, 100.1698 mm): Pad 9 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.6100 mm)
+    Rule: netclass 'Default'; error
+    @(83.1622 mm, 101.4698 mm): PTH pad 11 [<no net>] of U3
+    @(83.8122 mm, 100.1698 mm): Pad 9 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.6100 mm)
+    Rule: netclass 'Default'; error
+    @(84.4622 mm, 101.4698 mm): PTH pad 10 [<no net>] of U3
+    @(83.8122 mm, 100.1698 mm): Pad 9 [<no net>] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(44.1754 mm, 103.8250 mm): PTH pad 32 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(44.1754 mm, 107.6250 mm): PTH pad 31 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(44.1754 mm, 106.6750 mm): PTH pad 30 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(44.1754 mm, 104.7750 mm): PTH pad 29 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0746 mm)
+    Rule: netclass 'Default'; error
+    @(44.1754 mm, 105.7250 mm): PTH pad 28 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(41.4754 mm, 105.7250 mm): PTH pad 27 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(41.4754 mm, 104.7750 mm): PTH pad 26 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(41.4754 mm, 106.6750 mm): PTH pad 25 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(41.4754 mm, 107.6250 mm): PTH pad 24 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1254 mm)
+    Rule: netclass 'Default'; error
+    @(41.4754 mm, 103.8250 mm): PTH pad 23 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.3500 mm)
+    Rule: netclass 'Default'; error
+    @(42.8254 mm, 103.8250 mm): PTH pad 22 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.3500 mm)
+    Rule: netclass 'Default'; error
+    @(42.8254 mm, 107.6250 mm): PTH pad 21 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 1.3000 mm)
+    Rule: netclass 'Default'; error
+    @(42.8254 mm, 106.6750 mm): PTH pad 20 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 1.3000 mm)
+    Rule: netclass 'Default'; error
+    @(42.8254 mm, 104.7750 mm): PTH pad 19 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 1.4246 mm)
+    Rule: netclass 'Default'; error
+    @(42.8254 mm, 105.7250 mm): PTH pad 18 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(30.1500 mm, 107.4500 mm): Footprint U8
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(30.1500 mm, 107.4500 mm): Footprint U8
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(42.8254 mm, 105.7250 mm): Footprint U7
+[malformed_courtyard]: Footprint has malformed courtyard (not a closed shape)
+    Local override; error
+    @(42.8254 mm, 105.7250 mm): Footprint U7
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(45.7500 mm, 173.5750 mm): Pad 4 [GND] of U2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(80.9372 mm, 100.8048 mm): Pad 7 [GND] of U3 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(39.7754 mm, 108.0000 mm): Pad 16 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 109.3500 mm): PTH pad 24 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 106.5000 mm): PTH pad 29 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 107.4500 mm): PTH pad 18 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 106.5000 mm): PTH pad 19 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 105.5500 mm): PTH pad 22 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 107.4500 mm): PTH pad 28 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 105.5500 mm): PTH pad 32 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 105.5500 mm): PTH pad 23 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 106.5000 mm): PTH pad 26 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 108.4000 mm): PTH pad 30 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(31.5000 mm, 109.3500 mm): PTH pad 31 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 108.4000 mm): PTH pad 20 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(30.1500 mm, 109.3500 mm): PTH pad 21 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 108.4000 mm): PTH pad 25 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+    @(28.8000 mm, 107.4500 mm): PTH pad 27 [<no net>] of U8
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(31.3800 mm, 105.7242 mm): Polygon of U8 on F.Mask
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(50.3600 mm, 172.3300 mm): Pad B9 [unconnected-(J9-VBUS-PadA4)_3] of J9 on F.Cu
+    @(50.0600 mm, 172.3300 mm): Pad A4 [unconnected-(J9-VBUS-PadA4)_1] of J9 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(54.8600 mm, 172.3300 mm): Pad B4 [unconnected-(J9-VBUS-PadA4)] of J9 on F.Cu
+    @(55.1600 mm, 172.3300 mm): Pad A9 [unconnected-(J9-VBUS-PadA4)_2] of J9 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(44.1754 mm, 103.8250 mm): PTH pad 32 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(44.1754 mm, 107.6250 mm): PTH pad 31 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(44.1754 mm, 106.6750 mm): PTH pad 30 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(44.1754 mm, 104.7750 mm): PTH pad 29 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(44.1754 mm, 105.7250 mm): PTH pad 28 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.4754 mm, 105.7250 mm): PTH pad 27 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.4754 mm, 104.7750 mm): PTH pad 26 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.4754 mm, 106.6750 mm): PTH pad 25 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.4754 mm, 107.6250 mm): PTH pad 24 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.4754 mm, 103.8250 mm): PTH pad 23 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.8254 mm, 103.8250 mm): PTH pad 22 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.8254 mm, 107.6250 mm): PTH pad 21 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.8254 mm, 106.6750 mm): PTH pad 20 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.8254 mm, 104.7750 mm): PTH pad 19 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.8254 mm, 105.7250 mm): PTH pad 18 [<no net>] of U7
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(44.0554 mm, 103.9992 mm): Polygon of U7 on F.Mask
+    @(44.1754 mm, 103.8250 mm): PTH pad 32 [<no net>] of U7
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'WCR_Footprints'.
+    Local override; warning
+    @(45.1400 mm, 152.5000 mm): Footprint U1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7874 mm)
+    Rule: board setup constraints silk text height; warning
+    @(65.5550 mm, 112.5625 mm): Reference field of D1
+
+** Found 5 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.5500 mm, 103.3500 mm): Pad 2 [GND] of C_25 on F.Cu
+    @(27.1000 mm, 105.1750 mm): Pad 9 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.1000 mm, 109.0750 mm): Pad 15 [GND] of U8 on F.Cu
+    @(27.1000 mm, 109.7250 mm): Pad 16 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+    @(30.1246 mm, 107.4500 mm): Pad 17 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.7754 mm, 103.4500 mm): Pad 9 [GND] of U7 on F.Cu
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.8000 mm, 105.7250 mm): Pad 17 [GND] of U7 on F.Cu
+    @(94.0000 mm, 95.0000 mm): Zone [GND] on F.Cu, priority 2
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,12 @@
+# KiCad generated / local state
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+_autosave-*
+~*
+*.bak
+*-bak
+# OS
+.DS_Store
+Thumbs.db
