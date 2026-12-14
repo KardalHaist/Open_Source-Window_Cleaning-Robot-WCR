@@ -97,6 +97,10 @@ AMS1117-3.3 → ESP32-S3-WROOM-1 ── PWM/DIR/nSLEEP/FAULT ──► DRV8874 �
 - **A 427 MB early-stage video (`IMG_4828.MOV`).** It's too large for GitHub's 100 MB file limit, so it stays in my local archive.
 - **KiCad auto-backup zips, `fp-info-cache`, a SnapEDA installer, and vendor library exports for other EDA tools** (Altium, Eagle, OrCAD, …). I left these out as clutter. Only the KiCad libraries the project uses are kept.
 
+## License
+
+My original work in this repo (documentation, KiCad design files, renders, STLs, photos) is released under the [MIT License](LICENSE). Third-party material is **not** covered: the manufacturer datasheets, vendor-supplied KiCad symbols/footprints/3D models in `WCR_CUSTOM_LIBS/`, the inspiration concept guide, and the Chovery product/manual. Those remain the property of their owners.
+
 ## Credits
 
 - The single-fan rolling WCR concept in section 01 is **not my design**. It came from a project guide that inspired me, and it's credited there.
