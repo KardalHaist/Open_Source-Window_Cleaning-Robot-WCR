@@ -4,7 +4,7 @@
 
 **Dates:** July 1 to 12, 2026 · **Full order record:** [`WCR_Phase6_OrderRecord.md`](WCR_Phase6_OrderRecord.md)
 
-| Bare boards as received from JLCPCB | |
+| Bare boards as received from JLCPCB (Sorry forgot to take photo before stencil/paste step was excited) | |
 |---|---|
 | <img src="../07_Stencil_and_Reflow_Assembly/media/IMG_5196.jpg" width="380"> | <img src="../07_Stencil_and_Reflow_Assembly/media/IMG_5198.jpg" width="380"> |
 
