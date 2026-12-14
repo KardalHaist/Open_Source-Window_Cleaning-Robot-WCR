@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md) · Next: [02 — Reverse Engineering →](../02_Reverse_Engineering_Chovery_CL-1/README.md)
 
-**Timeframe:** January to April 2026
+**Project start:** 18 January 2026 (approximate, from the earliest project file) · **Timeframe:** January to April 2026
 
 ## The spark: a single-fan rolling WCR
 
@@ -40,6 +40,12 @@ Next I tested the motion and suction parts on the bench: **25GA-370 geared DC mo
 |---|---|
 | <img src="media/IMG_4838.jpg" width="320"> | [`25GA-370_test_motor/`](25GA-370_test_motor/) — STEP + STL model and a dimensioned datasheet ([PDF](25GA-370_test_motor/370_Motor_Datasheet_with_Dimension.pdf)). I used these to design motor mounts in Fusion. |
 
+### Video: breadboard motor test
+
+[![Early-stage breadboard test video](media/IMG_4828_video_thumbnail.jpg)](media/IMG_4828_early_stage_compressed.mp4)
+
+▶️ **[Watch the video (MP4, 3:44)](media/IMG_4828_early_stage_compressed.mp4)**: the breadboard version of the V1 schematic below, with an Arduino Nano driving a JGA25 12 V gear motor through a TB6612FNG breakout. *(Compressed from the 427 MB original to 720p so it fits on GitHub.)*
+
 ## First schematics (12 V, Arduino Nano + TB6612FNG)
 
 Before the "real" board, I drew two KiCad schematics for a 12 V prototype. They're my first Eeschema work, and the later 24 V design grew out of them.
@@ -66,9 +72,8 @@ Before the "real" board, I drew two KiCad schematics for a 12 V prototype. They'
 | Path | Description |
 |---|---|
 | `MVP_PROJECT_GUIDE_Wall_Climbing_Glass.pdf` | Inspiration concept guide (not my design) |
-| `media/` | Early-stage photos (concept diagrams, Cura slice, bench motor test) |
+| `media/` | Early-stage photos (concept diagrams, Cura slice, bench motor test) and the compressed breadboard test video |
 | `mvp_stl/` | MVP duct/base STLs (plain and ribbed) |
 | `early_schematics/` | V1/V2 KiCad schematics (`.kicad_sch`) with SVG/PNG renders |
 | `25GA-370_test_motor/` | Test motor STEP/STL/photo/datasheet |
 
-> A 427 MB early-stage video (`IMG_4828.MOV`) is in my local archive. It's too big for GitHub.

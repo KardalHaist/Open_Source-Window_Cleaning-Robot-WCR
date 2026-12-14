@@ -36,6 +36,7 @@ Each step was gated, documented, and audited, mostly with Claude Code.
 | **Drive** | 2× JGY370 24 V 150:1 self-locking worm-gear motors with Hall encoders |
 | **PCB** | **4-layer**, 70.5 × 85.0 mm, ENIG, 113 footprints, 96 nets, 122 vias. Stackup: Signal / GND / +24 V / Signal |
 | **Tools** | Fusion 360, KiCad 9 (Eeschema + Pcbnew), JLCPCB, Cura, Claude Code |
+| **Project start** | **18 January 2026** (approximate, based on the date of the earliest project file, the MVP concept guide) |
 | **Timeline** | January 2026 (MVP concept) → May 2026 (teardown and schematic) → July 2026 (fab order) → summer 2026 (assembly) → archived |
 
 ## Repository map: follow the build in order
@@ -94,7 +95,6 @@ AMS1117-3.3 → ESP32-S3-WROOM-1 ── PWM/DIR/nSLEEP/FAULT ──► DRV8874 �
 
 - **Firmware.** The project was archived before the planned firmware phase (Phase 7). No firmware or bench bring-up records exist.
 - **The Fusion 360 source file (.f3d).** Only the exported STLs are in the project files.
-- **A 427 MB early-stage video (`IMG_4828.MOV`).** It's too large for GitHub's 100 MB file limit, so it stays in my local archive.
 - **KiCad auto-backup zips, `fp-info-cache`, a SnapEDA installer, and vendor library exports for other EDA tools** (Altium, Eagle, OrCAD, …). I left these out as clutter. Only the KiCad libraries the project uses are kept.
 
 ## License
