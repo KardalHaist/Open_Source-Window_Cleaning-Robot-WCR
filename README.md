@@ -3,7 +3,7 @@
 > **Status: 🗄️ ARCHIVED.** I built this robot all the way to an assembled custom PCB and printed chassis. The finished robot could not hold suction on a window, so I've archived it. See [10 — Why Archived](10_Why_Archived/README.md).
 
 <p align="center">
-  <img src="07_Stencil_and_Reflow_Assembly/media/IMG_5201.jpg" width="32%" alt="Assembled WCR main board">
+  <img src="07_Stencil_and_Reflow_Assembly/media/IMG_5199.jpg" width="32%" alt="Solder Paste Application WCR Main Board">
   <img src="05_PCB_Layout_KiCad_Pcbnew/renders/3D_render_iso.png" width="40%" alt="KiCad 3D render of the WCR main board">
   <img src="02_Reverse_Engineering_Chovery_CL-1/photos/02_initial_open/IMG_4871.jpg" width="24%" alt="Chovery CL-1 teardown">
 </p>
