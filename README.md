@@ -16,11 +16,6 @@ A **window cleaning robot (WCR)** sticks to vertical glass with vacuum suction. 
 2. **3D-printed chassis parts** made on a consumer FDM printer
 3. **Off-the-shelf motors, blower, sensors, and battery**
 
-I'm an Electrical Engineering student, and I ran this as a full hardware development cycle:
-
-**inspiration → MVP prototype → reverse engineering of a commercial unit → component selection → schematic → 4-layer PCB layout → fabrication → stencil and reflow assembly → mechanical integration**
-
-Each step was gated, documented, and audited, mostly with Claude Code.
 
 ## Project at a glance
 
