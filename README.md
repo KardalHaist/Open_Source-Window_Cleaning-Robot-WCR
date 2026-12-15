@@ -98,5 +98,5 @@ My original work in this repo (documentation, KiCad design files, renders, STLs,
 ## Credits
 
 - The single-fan rolling WCR concept in section 01 is **not my design**. It came from a project guide that inspired me, and it's credited there.
-- The Chovery CL-1 is a commercial product by Chovery Technology Inc. I bought it, took it apart, and documented it for educational reverse engineering.
+- The Chovery CL-1 is a commercial product by Chovery Technology Inc. I bought it, took it apart, and documented it for educational reverse engineering. 
 - Datasheets in `03_Component_Selection_and_BOM/datasheets/` belong to their respective manufacturers.
