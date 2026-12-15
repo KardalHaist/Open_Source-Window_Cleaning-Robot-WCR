@@ -90,7 +90,7 @@ AMS1117-3.3 → ESP32-S3-WROOM-1 ── PWM/DIR/nSLEEP/FAULT ──► DRV8874 �
 
 - **The Fusion 360 source file (.f3d).** Only the exported STLs are in the project files.
 - **KiCad auto-backup zips, `fp-info-cache`, a SnapEDA installer, and vendor library exports for other EDA tools** (Altium, Eagle, OrCAD, …). I left these out as clutter. Only the KiCad libraries the project uses are kept.
-- **My pride and dignity after testing nonstop and realizing I should probably archive the project as it hit a dead end.**
+- **My pride and dignity**
 
 ## License
 
